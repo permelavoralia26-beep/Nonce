@@ -1,0 +1,8 @@
+node_modules
+dist
+netlify-dist
+test-results
+playwright-report
+*.zip
+.DS_Store
+screenshots
